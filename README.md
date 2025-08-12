@@ -903,18 +903,18 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - **Open Source Community** for amazing libraries
 
 ### **💼 Creator**
-**Built with ❤️ by [Your Name](https://github.com/your-username)**
+**Built with ❤️ by [Ayan Ahmed Khan](https://github.com/AyanAhmedKhan)**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yourportfolio.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AyanAhmedKhan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](inkedin.com/in/ayan-ahmed-khan-95978620a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ayanahmedkhan.live)
 
 ---
 
 ### **📞 Support & Community**
 - 💬 **Issues**: [GitHub Issues](https://github.com/your-username/video-gallery-app/issues)
 - 🐦 **Updates**: Follow for project updates
-- 📧 **Contact**: your.email@example.com
+- 📧 **Contact**: ayan.ahmedkhan@gmail.com
 
 ⭐ **Star this repository if it helped you build something amazing!**
 
